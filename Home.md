@@ -13,7 +13,7 @@ Welcome to the Clinic-Management-App wiki!
 - Manage Appointments
 - Prepare Reschedule Functionality (Iteration 2 setup)
 
-###Iteration 2 Goals
+###  **Iteration 2 Goals**
 
 * Implement Cancel & Reschedule Appointment feature
 
