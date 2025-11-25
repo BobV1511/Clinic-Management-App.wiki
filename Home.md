@@ -13,5 +13,17 @@ Welcome to the Clinic-Management-App wiki!
 - Manage Appointments
 - Prepare Reschedule Functionality (Iteration 2 setup)
 
+###Iteration 2 Goals
+
+* Implement Cancel & Reschedule Appointment feature
+
+* Build Patient List page
+
+* Develop Notification System
+
+* Improve API integration and debugging
+
+* Finalize UI/UX adjustments for completed features
+
 ### Notes
 The team uses GitHub for version control and project management.
